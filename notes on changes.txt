@@ -1,0 +1,14 @@
+Notes on Changes Made
+
+1. Normalization is done to broke one big messy table into multiple related tables.
+
+2. Gender mapping 
+  'M' -> 'Male', 
+  'F' -> 'Female' 
+is done to show data mapping.
+
+3. Date Casting from VARCHAR to DATE to show casting.
+
+4. Used DISTINCT to avoid repeated authors/books.
+
+5. Referential integrity maintained by enforcing FKs.
