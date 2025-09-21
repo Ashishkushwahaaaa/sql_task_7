@@ -18,3 +18,6 @@ INSERT INTO legacy_library VALUES
 ('Operating Systems', 'Galvin', 'Wiley', 'Rahul', 'M', '2025-08-05', '2025-08-20'),
 ('AI Basics', 'Russell', 'Pearson', 'Sneha', 'F', '2025-08-06', '2025-08-18'),
 ('AI Basics', 'Russell', 'Pearson', 'Ashish', 'M', '2025-08-07', '2025-08-21');
+
+
+SELECT * FROM legacy_library;
